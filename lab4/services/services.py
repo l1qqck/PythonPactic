@@ -99,7 +99,7 @@ class Service:
 
 			searchValue = input("Введите то что ищете: ")
 			for car in data:
-				if str(car[carKeys[int(status)]]) == searchValue:
+				if str(car[carKeys[int(status)-1]]) == searchValue:
 					listOfCars.append(car)
 				
 			break	
